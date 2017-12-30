@@ -6,8 +6,8 @@ This project was generated with [Angular CLI](https://github.com/angular/angular
 
 1. Install Node js.
 2. verify using following commands.</br>
-`node -v`</br>
-`npm -v`</br>
+node -v</br>
+npm -v</br>
 `npm i -g npm` if you want to update your npm version
 3. Install angular-cli using following command </br>
 `npm install -g @angular/cli`</br>
