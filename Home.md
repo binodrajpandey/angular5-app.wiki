@@ -30,7 +30,6 @@ If you want to uninstall your angular use following command.<br/>
 3. Add HttpModule in import section of `app.module.ts` .
 4. write method to communicate with server.
 
-
 ## Routing
 1. In order for routing lets create different component using angular-cli under `src/app`.<br/>
  `ng g c student`<br/>
@@ -41,7 +40,11 @@ If you want to uninstall your angular use following command.<br/>
 3. Now go to `app.module.ts` file and add routing in import section.<br/>
 4. Go to `index.html` file and add base element.<br/>
 5. Go to `app.component.ts` and write `router-outlet` tag in template.
-
+## LogIn to remote server which is oauth2 configured.
+1. Get `access_token` from the *authorization server*.
+2. Save this `access_token` in cookie with given expire date. you can get token expire date from the server.
+ In order to save the token in cookie you have to install cookie using following command.<br/>
+`npm install ng2-cookies`
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
