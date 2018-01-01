@@ -41,10 +41,13 @@ If you want to uninstall your angular use following command.<br/>
 4. Go to `index.html` file and add base element.<br/>
 5. Go to `app.component.ts` and write `router-outlet` tag in template.
 ## LogIn to remote server which is oauth2 configured.
-1. Get `access_token` from the *authorization server*.
-2. Save this `access_token` in cookie with given expire date. you can get token expire date from the server.
+1. Create *login component* to take username and password from the user
+2. Get `access_token` from the *authorization server*.
+3. Save this `access_token` in cookie with given expire date. you can get token expire date from the server.
  In order to save the token in cookie you have to install cookie using following command.<br/>
 `npm install ng2-cookies`
+4. check credential before you browse every component.
+5. Implement logout method which will delete access_token from Cookie and redirect to home.
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
