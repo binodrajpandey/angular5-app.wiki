@@ -4,7 +4,7 @@ This project was generated with [Angular CLI](https://github.com/angular/angular
 
 ## Development steps
 
-1. Install Node js.
+1. Install Node js. To download nodejs go to https://nodejs.org/en/download/ page
 2. verify using following commands.<br/>
 `node -v`<br/>
 `npm ` <br/>
